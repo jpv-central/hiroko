@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>平山寛子 | Hiroko Hirayama</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@200;300&family=Shippori+Mincho:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fcfcfa;
+  --ink:#1c1c1a;
+  --soft:#8a8880;
+  --line:#e7e5de;
+  --accent:#5f7c31;        /* Apple Green — 文字用 */
+  --accent-light:#7a9a45;  /* Apple Green — 罫・装飾用 */
+  --accent-pale:#eef2e4;
+  --mincho:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --latin:"Cormorant Garamond","Shippori Mincho",serif;
+  --sans:"Jost","Shippori Mincho","Hiragino Sans",sans-serif;
+  --side:250px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--mincho);
+  line-height:2.15;letter-spacing:.07em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* ---------- sidebar ---------- */
+aside{
+  position:fixed;top:0;left:0;bottom:0;width:var(--side);z-index:40;
+  padding:52px 32px;display:flex;flex-direction:column;justify-content:space-between;
+  border-right:1px solid var(--line);background:var(--bg);
+}
+.logo{font-family:var(--latin);font-weight:300;font-size:23px;letter-spacing:.14em;line-height:1.35}
+.logo b{display:block;font-weight:400}
+.logo span{display:block;font-family:var(--mincho);font-size:11px;letter-spacing:.5em;
+  color:var(--soft);margin-top:14px}
+.side-nav{list-style:none;font-family:var(--sans);font-size:11.5px;letter-spacing:.22em;font-weight:300}
+.side-nav li{border-top:1px solid var(--line)}
+.side-nav li:last-child{border-bottom:1px solid var(--line)}
+.side-nav a{display:flex;justify-content:space-between;align-items:center;padding:15px 0;
+  color:var(--soft);transition:color .35s,padding .35s}
+.side-nav a:hover{color:var(--accent);padding-left:6px}
+.side-nav em{font-style:normal;font-size:9.5px;letter-spacing:.14em;opacity:.6}
+.side-foot{font-family:var(--sans);font-size:10px;letter-spacing:.18em;color:var(--soft);line-height:2.2}
+
+main{margin-left:var(--side)}
+
+/* ---------- hero ---------- */
+.hero{height:100vh;min-height:620px;position:relative;display:grid;place-items:center;
+  text-align:center;overflow:hidden;padding:0 40px}
+.hero .bg{position:absolute;inset:0;
+  background:
+    radial-gradient(120% 80% at 50% 0%, #ffffff 0%, rgba(255,255,255,0) 60%),
+    linear-gradient(168deg,#f3f6ea 0%,#e9efdc 42%,#dfe7cf 100%);
+}
+.hero-copy{position:relative;z-index:2}
+.hero .mark{font-family:var(--latin);font-style:italic;font-size:15px;letter-spacing:.14em;
+  color:var(--accent);margin-bottom:38px}
+.hero h1{font-family:var(--mincho);font-weight:400;
+  font-size:clamp(30px,4.4vw,58px);letter-spacing:.22em;line-height:1.85;text-indent:.22em}
+.hero .rule{width:44px;height:1px;background:var(--accent-light);margin:46px auto 40px;opacity:.8}
+.hero .name{font-family:var(--latin);font-weight:300;font-size:clamp(15px,1.5vw,19px);
+  letter-spacing:.42em;color:#4a4a45;text-indent:.42em}
+.hero .name em{display:block;font-style:normal;font-family:var(--mincho);font-size:.68em;
+  letter-spacing:.5em;color:var(--soft);margin-top:16px;text-indent:.5em}
+.scroll{position:absolute;left:50%;transform:translateX(-50%);bottom:44px;
+  font-family:var(--sans);font-size:9.5px;letter-spacing:.42em;color:var(--soft);z-index:2}
+
+/* ---------- sections ---------- */
+section{padding:150px 40px;border-bottom:1px solid var(--line)}
+.inner{max-width:760px;margin:0 auto}
+.head{text-align:center;margin-bottom:84px}
+.head .idx{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.42em;
+  color:var(--accent);margin-bottom:26px}
+.head h2{font-family:var(--mincho);font-weight:400;font-size:clamp(24px,2.8vw,34px);
+  letter-spacing:.24em;line-height:1.5;text-indent:.24em}
+.head .sub{display:block;font-family:var(--latin);font-style:italic;font-size:14px;
+  letter-spacing:.1em;color:var(--soft);margin-top:20px}
+.head .orn{width:1px;height:34px;background:var(--line);margin:32px auto 0}
+
+p{font-size:15px;line-height:2.6;margin-bottom:1.7em;color:#2e2e2b}
+.lead{font-size:19px;line-height:2.35;letter-spacing:.11em;margin-bottom:2em}
+.center{text-align:center}
+
+/* ---------- likes ---------- */
+.likes{margin-top:74px;padding-top:44px;border-top:1px solid var(--line);text-align:center}
+.likes-t{font-family:var(--sans);font-size:10px;letter-spacing:.42em;color:var(--accent);
+  margin-bottom:30px!important}
+.likes ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 0}
+.likes li{font-size:15px;letter-spacing:.1em;padding:0 20px;line-height:1.7;
+  border-right:1px solid var(--line)}
+.likes li:last-child{border-right:0}
+
+/* ---------- style list ---------- */
+.rules{list-style:none;counter-reset:r}
+.rules li{counter-increment:r;border-top:1px solid var(--line);padding:42px 0 42px 74px;
+  position:relative;transition:padding-left .45s}
+.rules li:last-child{border-bottom:1px solid var(--line)}
+.rules li:hover{padding-left:84px}
+.rules li::before{content:counter(r,decimal-leading-zero);position:absolute;left:0;top:48px;
+  font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--accent)}
+.rules q{quotes:none;display:block;font-size:clamp(17px,2vw,22px);line-height:1.95;letter-spacing:.1em}
+.rules span{display:block;margin-top:16px;font-size:13.5px;line-height:2.2;color:var(--soft)}
+
+/* ---------- words ---------- */
+.piece{border-top:1px solid var(--line);padding:60px 0}
+.piece:last-child{border-bottom:1px solid var(--line)}
+.piece h3{font-family:var(--mincho);font-weight:500;font-size:17px;letter-spacing:.2em;
+  margin-bottom:30px;color:var(--accent)}
+.piece p{font-size:15px;line-height:2.7;margin-bottom:1.4em}
+.piece p:last-child{margin-bottom:0}
+
+/* ---------- contact ---------- */
+.contact{border-bottom:none}
+.mailto{display:inline-block;font-family:var(--latin);font-weight:300;
+  font-size:clamp(22px,3vw,34px);letter-spacing:.08em;margin-top:14px;
+  border-bottom:1px solid var(--line);padding-bottom:12px;transition:border-color .45s,color .45s}
+.mailto:hover{border-color:var(--accent);color:var(--accent)}
+.links{margin-top:48px;display:flex;flex-wrap:wrap;justify-content:center;gap:32px;
+  font-family:var(--sans);font-size:10.5px;letter-spacing:.24em;color:var(--soft)}
+.links a{transition:color .35s}
+.links a:hover{color:var(--accent)}
+
+footer{margin-left:var(--side);padding:34px 40px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--soft)}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1000px){
+  :root{--side:0px}
+  aside{position:sticky;top:0;bottom:auto;width:100%;flex-direction:column;align-items:stretch;
+    gap:12px;padding:14px 20px 12px;border-right:none;border-bottom:1px solid var(--line);
+    background:rgba(252,252,250,.94);backdrop-filter:blur(8px)}
+  .logo{font-size:16px;letter-spacing:.12em;line-height:1;display:flex;align-items:baseline;gap:8px}
+  .logo b{display:inline}
+  .logo span{display:inline;margin-top:0;font-size:9.5px;letter-spacing:.32em}
+  .side-nav{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+  .side-nav::-webkit-scrollbar{display:none}
+  .side-nav li{border:none!important;flex:0 0 auto}
+  .side-nav a{padding:0;font-size:10.5px;letter-spacing:.16em;white-space:nowrap}
+  .side-nav a:hover{padding-left:0}
+  .side-nav em{display:none}
+  .side-foot{display:none}
+  main,footer{margin-left:0}
+  .hero{height:82vh;min-height:480px;padding:0 24px}
+  section{padding:88px 24px}
+  .head{margin-bottom:56px}
+  .rules li{padding:34px 0 34px 0}
+  .rules li:hover{padding-left:0}
+  .rules li::before{position:static;display:block;margin-bottom:14px}
+  .piece{padding:44px 0}
+  footer{padding:26px 20px}
+}
+</style>
+</head>
+<body>
+
+<aside>
+  <a class="logo" href="#top">HIROKO<b>HIRAYAMA</b><span>平山寛子</span></a>
+  <ul class="side-nav">
+    <li><a href="#about">About<em>私について</em></a></li>
+    <li><a href="#style">Style<em>装いのこと</em></a></li>
+    <li><a href="#words">Words<em>ことば</em></a></li>
+    <li><a href="#contact">Contact<em>連絡</em></a></li>
+  </ul>
+  <div class="side-foot">hiroko.homes<br>© 2026</div>
+</aside>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="bg"></div>
+    <div class="hero-copy">
+      <p class="mark">Beauty circulates.</p>
+      <h1>美意識は、<br>循環します。</h1>
+      <div class="rule"></div>
+      <p class="name">HIROKO HIRAYAMA<em>平山寛子</em></p>
+    </div>
+    <div class="scroll">SCROLL</div>
+  </div>
+
+  <section id="about" class="rv">
+    <div class="inner">
+      <div class="head">
+        <span class="idx">01 — ABOUT</span>
+        <h2>私について</h2>
+        <span class="sub">An eye, kept in practice.</span>
+        <div class="orn"></div>
+      </div>
+      <p class="lead">東京・三田に生まれ、いまは南青山で「アタリー」という店をやっています。</p>
+      <p>母も、その母も、服やジュエリーを選ぶ仕事をしてきました。銀座に店が生まれたのが1928年ですから、私で四代目にあたります。</p>
+      <p>ニューヨークで暮らした時期があります。主張はあるけれど、多すぎない。あの街で覚えたその加減が、いまも装いの土台になっています。</p>
+      <p>一年を通してワンピースを着ています。ストールは365日、手放しません。腕時計はほとんどしません。時間を知るための道具は、装いの中では優先順位が低いように思います。</p>
+      <p>インドへ買い付けに行き、スイスからロゼワインを取り寄せ、若いつくり手の展示をつくります。美術も、景色も、料理も、めぐりめぐって装いに返ってきます。良いものに触れた分だけ、選ぶ目は育つと思っています。</p>
+      <p>売れ筋ではないもの、売るのが難しいものが好きです。合わせ方さえ間違えなければ、いちばんよく効くのはそういうものだからです。</p>
+
+      <div class="likes">
+        <p class="likes-t">好きなもの</p>
+        <ul>
+          <li>ワンピース</li><li>ストール</li><li>ブローチ</li><li>ブレスレット</li>
+          <li>ロゼワイン</li><li>骨董通り</li><li>インドの色</li>
+          <li>若いつくり手</li><li>引き算</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="style" class="rv">
+    <div class="inner">
+      <div class="head">
+        <span class="idx">02 — STYLE</span>
+        <h2>装いのこと</h2>
+        <span class="sub">Always take one thing off.</span>
+        <div class="orn"></div>
+      </div>
+      <ul class="rules">
+        <li>
+          <q>鏡の前で、必ずもう一つ外す。</q>
+          <span>つけたいところを、あえて一つ引く。多すぎないことのほうが、ずっと難しいと思います。</span>
+        </li>
+        <li>
+          <q>色は、三色まで。</q>
+          <span>それ以上は、たいてい足しすぎです。</span>
+        </li>
+        <li>
+          <q>その国の光に、合う色がある。</q>
+          <span>同じピンクでも、ヨーロッパでは少しグレイッシュに。インドではビビッドに。アフリカでは、乾いた空気に合う色を選びます。</span>
+        </li>
+        <li>
+          <q>ストールは、三百六十五日。</q>
+          <span>空調から身を守るためにも、装いのアクセントとしても。一枚あれば、その日の装いが変わります。</span>
+        </li>
+        <li>
+          <q>ブローチは、日本人によく似合う。</q>
+          <span>体型に無理がなく、それでいてきちんとエレガントに見える。もっと使われていい道具だと思います。</span>
+        </li>
+        <li>
+          <q>本当に必要なものは、そう多くない。</q>
+          <span>上質で、何通りにも装えて、いつも身につけられるもの。それが揃えば、数はいりません。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="words" class="rv">
+    <div class="inner">
+      <div class="head">
+        <span class="idx">03 — WORDS</span>
+        <h2>ことば</h2>
+        <span class="sub">In her own words.</span>
+        <div class="orn"></div>
+      </div>
+
+      <div class="piece">
+        <h3>美意識は循環します</h3>
+        <p>美意識という名の宇宙から、アタリーの空間を経て、アタリーの品々を所有された人々の心の中を、限りなく循環します。</p>
+        <p>東京　南青山　アタリー<br>世界の何処にもない場所。</p>
+      </div>
+
+      <div class="piece">
+        <h3>時間と、季節と</h3>
+        <p>時間を意識する行為と、時の流れを意識するそれには、似て非なるものがあります。否応なく、身を委ねるのが前者であれば、季節の移ろいとしてとらえるのが、後者といえるかもしれません。</p>
+        <p>時の流れに緩急がある様に、季節の移ろいにも濃淡があります。生きることそのものを、自らの美意識の延長線上に位置付けると、このふたつがうまく絡まり、程よく生活の中に溶け込んでいきます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact rv">
+    <div class="inner center">
+      <div class="head">
+        <span class="idx">04 — CONTACT</span>
+        <h2>連絡先</h2>
+        <span class="sub">Please do write.</span>
+        <div class="orn"></div>
+      </div>
+      <p>お仕事のご相談も、そうでないお便りも歓迎します。</p>
+      <a class="mailto" href="#">hello@hiroko.homes</a>
+      <div class="links">
+        <a href="#">INSTAGRAM</a><a href="#">ATTIRE</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer><span>© 2026 HIROKO HIRAYAMA</span><span>hiroko.homes</span></footer>
+
+<script>
+const io = new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+}, {threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
